@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://shafqatrehmann374-code.github.io/sr-shoes/sitemap.xml
